@@ -1,0 +1,16 @@
+Control ID,Control (Lakeside),ISO/IEC 27001:2022 Annex A,NIST CSF 2.0,GDPR,Control Owner,Evidence,Linked Risks
+LDS-01,Information security policy approved and reviewed annually,5.1 Policies for information security,GV.PO-01,Art 24(2),CISO,Approved policy; board minutes,All
+LDS-02,Security roles and responsibilities defined,5.2 Information security roles and responsibilities,GV.RR-02,Art 37-39 (DPO),CISO,RACI chart; job descriptions,All
+LDS-03,Asset inventory with owners and classification,5.9 Inventory of information and other associated assets; 5.12 Classification,ID.AM-01; ID.AM-02,Art 30 (records of processing),Head of IT,Asset register export,R-007
+LDS-04,Least-privilege access with quarterly reviews,5.15 Access control; 5.18 Access rights,PR.AA-05,Art 32(1)(b),Asset owners,Access review records,R-003
+LDS-05,MFA for remote and privileged access,8.5 Secure authentication,PR.AA-03,Art 32(1)(b),Head of IT,MFA configuration report,R-002
+LDS-06,Security awareness training and phishing tests,6.3 Information security awareness education and training,PR.AT-01,Art 39(1)(b),CISO,Training completion report,R-002
+LDS-07,Vulnerability scanning and patching SLAs,8.8 Management of technical vulnerabilities,ID.RA-01; PR.PS-02,Art 32(1)(d),Head of Engineering,Scan reports; patch tickets,R-004
+LDS-08,Encryption of data at rest and in transit,8.24 Use of cryptography,PR.DS-01; PR.DS-02,Art 32(1)(a),Head of Engineering,Encryption settings; TLS scan,R-007
+LDS-09,Backups that are immutable and restore-tested,8.13 Information backup,PR.DS-11,Art 32(1)(c),Head of IT,Backup logs; restore test record,R-001
+LDS-10,Logging and security monitoring,8.15 Logging; 8.16 Monitoring activities,PR.PS-04; DE.CM-01; DE.CM-09,Art 32(1)(d),Head of Engineering,SIEM alert samples,R-008
+LDS-11,Secure configuration and change management,8.9 Configuration management; 8.32 Change management,PR.PS-01,Art 25,Head of Engineering,Change tickets; config baselines,R-008
+LDS-12,Supplier security assessment and contracts,5.19 Supplier relationships; 5.20 Addressing security within supplier agreements,GV.SC-05; GV.SC-07,Art 28,Procurement Lead,Supplier questionnaires; DPAs,R-005
+LDS-13,Incident response and breach notification,5.24 Incident management planning; 5.26 Response to incidents,RS.MA-01; RS.CO-02,Art 33; Art 34,CISO / DPO,IR plan; tabletop report; incident log,R-006
+LDS-14,Business continuity and ICT readiness,5.29 Information security during disruption; 5.30 ICT readiness for business continuity,RC.RP-01,Art 32(1)(b)-(c),COO,BCP; DR test results,R-001; R-009
+LDS-15,Privacy by design and DPIAs,5.34 Privacy and protection of PII,GV.OC-03,Art 25; Art 35,Data Protection Officer,DPIA register,R-010
