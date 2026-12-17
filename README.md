@@ -5,6 +5,8 @@
 
 This repository is a hands-on portfolio of GRC work products, built for a **fictional company, Lakeside Data Services Ltd**, a 150-person cloud analytics firm that processes customer personal data in the EU and East Africa. Every document is original work and contains no real company data.
 
+[![Mobile Money Risk and Controls Pack](05-fintech-mobile-money/images/banner.png)](05-fintech-mobile-money/README.md)
+
 ## What this portfolio shows
 
 | Area | Work product | Frameworks |
@@ -13,6 +15,7 @@ This repository is a hands-on portfolio of GRC work products, built for a **fict
 | Risk management | [Risk assessment methodology](02-risk-management/risk-methodology.md), [Risk register](02-risk-management/risk-register.csv) | ISO/IEC 27005, NIST CSF 2.0 |
 | Compliance | [Control mapping](03-compliance-mapping/control-mapping.csv) across three frameworks | ISO 27001 Annex A, NIST CSF 2.0, GDPR |
 | Audit | [Internal audit checklist](04-audit/internal-audit-checklist.md) with sample findings | ISO/IEC 27001 Clause 9.2 |
+| **Fintech (new)** | [Mobile money risk and controls pack](05-fintech-mobile-money/README.md): risk register, risk impact assessment, control matrix, KRI dashboard, board report and colour-coded Excel workbook | Uganda NPS Act 2020, AML Act, Data Protection and Privacy Act 2019, ISO 27001, PCI DSS v4.0.1, NIST CSF 2.0 |
 
 ## Skills demonstrated
 
